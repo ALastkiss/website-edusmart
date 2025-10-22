@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduSmart - Platform Pembelajaran Online</title>
+  <style>
+    /* ====== STYLE UMUM ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background: linear-gradient(135deg, #2d89ef, #4361ee);
+      color: white;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    nav a {
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd43b;
+    }
+
+    /* ====== HERO SECTION ====== */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=1920&q=80') no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      padding: 12px 30px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background-color: #ffd43b;
+      color: #333;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #fff;
+      transform: scale(1.05);
+    }
+
+    /* ====== SECTION ====== */
+    section {
+      padding: 60px 80px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 30px;
+      color: #2d89ef;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background-color: #2d89ef;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+      margin-top: 60px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero h2 {
+        font-size: 32px;
+      }
+
+      section {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>EduSmart</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="artikel.html">Artikel</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Belajar Jadi Lebih Mudah dan Menyenangkan</h2>
+      <p>Akses berbagai materi pembelajaran interaktif dan artikel edukatif untuk semua jenjang pendidikan.</p>
+      <a href="artikel.html">
+        <button>Mulai Belajar</button>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== MATERI ===== -->
+  <section id="materi">
+    <h2>Materi Populer</h2>
+    <div class="cards">
+      <a href="matematika.html", class="card">
+         <img src="cara-menghafal-rumus-matematika.png" alt="Matematika">
+             <h3>Matematika</h3>
+            <p>Pelajari konsep dasar hingga lanjutan dengan contoh interaktif dan soal latihan.</p>
+      </a>
+            
+
+      <a href="indonesia.html" class="card">
+        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=600&q=80" alt="Bahasa Indonesia">
+        <h3>Bahasa Indonesia</h3>
+        <p>Asah kemampuan membaca, menulis, dan memahami teks dengan cara yang seru.</p>
+    </a>
+      
+      <a href="ipa.html" class="card">
+        <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=600&q=80" alt="IPA">
+        <h3>Ilmu Pengetahuan Alam</h3>
+        <p>Eksperimen virtual dan pembelajaran sains yang mudah dipahami.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== ARTIKEL ===== -->
+  <section id="artikel">
+    <h2>Artikel Edukasi</h2>
+    <div class="cards">
+     <a href="tips.html"  class="card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80" alt="Tips Belajar">
+        <h3>Tips Belajar Efektif di Rumah</h3>
+        <p>Strategi belajar mandiri yang terbukti meningkatkan fokus dan hasil belajar.</p>
+      </a>
+      <a href="motivasi.html" class="card">
+        <img src="https://images.unsplash.com/photo-1522205408450-add114ad53fe?auto=format&fit=crop&w=600&q=80" alt="Motivasi">
+        <h3>Bangun Motivasi Belajar Setiap Hari</h3>
+        <p>Temukan cara menjaga semangat belajar agar tetap produktif.</p>
+      </a>
+      <a href="teknologi.html" class="card">
+        <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=600&q=80" alt="Teknologi">
+        <h3>Teknologi dalam Dunia Pendidikan</h3>
+        <p>Bagaimana teknologi membantu siswa dan guru mencapai hasil maksimal.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 EduSmart. Semua Hak Dilindungi.</p>
+    <p>Made by Mustafa Bilal untuk Pendidikan Indonesia</p>
+  </footer>
+
+</body>
+</html>
